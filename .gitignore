@@ -1,0 +1,28 @@
+# Secrets — never commit real keys
+.env
+.env.local
+
+# Claude Code session/tool state — not project content
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated output (decks, previews, logs, checkpoints) — large and user-specific
+output/
+tests/out/
+*.sqlite
+*.sqlite3
+versions/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

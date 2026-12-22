@@ -1,0 +1,29 @@
+yt-dlp
+youtube-transcript-api
+python-pptx
+openai
+pydantic>=2
+langgraph-checkpoint-sqlite   # graph.py: keeps a paused run on disk so it survives an app restart
+lxml                          # docxread.py reads Word XML; tools.py strips HTML
+numpy                         # verify.py compares slide pictures
+requests                      # tools.py fetches a linked page / searches the web
+faster-whisper
+imageio-ffmpeg
+python-dotenv
+streamlit
+pandas
+Pillow
+langgraph
+trafilatura
+pytesseract  # OCR fallback on non-Windows; needs the Tesseract binary installed separately
+pdfplumber   # read text, ruled tables and images out of an uploaded PDF (MIT)
+pypdfium2    # render PDF pages to pictures (BSD/PDFium); also used for previews without PowerPoint
+reportlab    # test-only: draws the PDF fixtures in tests/make_decks.py (not used at runtime)
+pypdf        # test-only: also used to build encrypted PDF fixtures in tests/make_decks.py
+fastapi      # api.py: the REST API (start_api.ps1)
+uvicorn      # api.py: the ASGI server start_api.ps1 runs
+olefile      # embedded.py: reads charts embedded as old-format Excel/Graph objects
+xlrd         # embedded.py: reads the old .xls chart data inside those embedded objects
+filelock     # office.py: one PowerPoint/LibreOffice job at a time
+# 4.1.0 is blocked by Windows Smart App Control on this PC; 4.0.2 loads
+xxhash==4.0.2

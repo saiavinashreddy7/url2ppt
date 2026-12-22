@@ -1,0 +1,10 @@
+[
+  {"name": "html_course.pptx", "file": "tests/decks/real/html_course.pptx",
+   "templates": ["templates/template.pptx", "output/templates/8bbb8614ca07.pptx"]},
+  {"name": "example_chart.ppt", "file": "tests/decks/real/example_chart.ppt", "templates": ["templates/template.pptx"]},
+  {"name": "hard_cases.pptx", "file": "tests/decks/real/hard_cases.pptx",
+   "templates": ["templates/template.pptx", "output/templates/8bbb8614ca07.pptx"]},
+  {"name": "mcp.pptx", "file": "output/Understanding_Model_Context_Protocol__MCP_.pptx",
+   "templates": ["output/templates/8bbb8614ca07.pptx"]},
+  {"name": "git.pptx", "file": "output/Introduction_to_Git.pptx", "templates": ["output/templates/8bbb8614ca07.pptx"]}
+]
